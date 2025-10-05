@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+
+</DOCTYPE><html>
+<head>
+<title>testerton</title>
+<script>
+function random() {
+    const min = 1
+    const max = 7
+    const numberNames= {
+        1: "One",
+        2: "Two",
+        3: "Three",
+        4: "Four",
+        5: "Five",
+        6: "Six"
+    };
+        document.getElementById("random").innerHTML=numberNames[(Math.floor(Math.random() * (max - min) ) + min)];
+}
+
+</script>
+</head>
+
+<body>
+<button onclick="random()">Roll the di..</button>
+<p id="random"></p>
+</body>
+</html>

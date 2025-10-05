@@ -1,0 +1,70 @@
+<!DOCTYPE HTML>
+
+</DOCTYPE>
+<html>
+
+<head>
+    <title>testerton</title>
+    <script>
+        function grade() {
+            let analysis = document.getElementById("analysis").value;
+            let design = document.getElementById("design").value;
+            let implementation = document.getElementById("implementation").value;
+            let evaluation = document.getElementById("evaluation").value;
+            let marks = Number(analysis) + Number(design) + Number(implementation) + Number(evaluation);
+            if (marks >= 80) {
+                gradePoint = "A*";
+                nextGrade="You have the highest grade";
+            }
+            else if (marks >= 67) {
+                gradePoint = "A";
+                nextGrade=80-marks;
+            }
+            else if (marks >= 54) {
+                gradePoint = "B";
+                nextGrade=67-marks;
+            }
+            else if (marks >= 41) {
+                gradePoint = "C";
+                nextGrade=54-marks;
+            }
+            else if (marks >= 31) {
+                gradePoint = "D";
+                nextGrade=41-marks;
+            }
+            else if (marks >= 22) {
+                gradePoint = "E";
+                nextGrade=31-marks;
+            }
+            else if (marks >= 13) {
+            gradePoint = "F";
+            nextGrade=22-marks;
+            }
+            else if (marks >= 4) {
+            gradePoint = "G";
+            nextGrade=13-marks;
+            }
+            else {
+            gradePoint="U";
+            nextGrade=4-marks;
+            }
+
+            document.getElementById("gradePoint").innerHTML = gradePoint
+            document.getElementById("marks").innerHTML = marks
+            document.getElementById("next").innerHTML = nextGrade
+        }
+    </script>
+</head>
+
+<body>
+    <input type="number" min="0" max="25" id="analysis">Analysis</input><br>
+    <input type="number" min="0" max="25" id="design">Design</input><br>
+    <input type="number" min="0" max="25" id="implementation">Implementation</input><br>
+    <input type="number" min="0" max="25" id="evaluation">Evaluation</input><br>
+    <button type="button" onclick="grade()">Click me for the results</button>
+    <p id="gradePoint"></p>
+    <p id="marks"></p>
+    <p id="next"></p>
+</body>
+
+</html>

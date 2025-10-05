@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+
+</DOCTYPE><html>
+<head>
+<title>testerton</title>
+<script>
+function add(){
+    let n1=document.getElementById("num1").value;
+    let n2=document.getElementById("num2").value;
+    let ans=Number(n1)+Number(n2);
+    document.getElementById("answer1").innerHTML=ans;
+    console.log(ans);
+}
+</script>
+</head>
+
+<body>
+<h1>Addition</h1>
+<input type="number" id="num1">Number1</input><br>
+<input type="number" id="num2">Number2</input><br>
+<button type="button" onclick="add()">Click me for the answer</button>
+<p id="answer1"></p>
+
+</body>
+</html>

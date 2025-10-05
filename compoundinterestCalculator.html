@@ -1,0 +1,30 @@
+<!DOCTYPE HTML>
+
+</DOCTYPE><html>
+<head>
+<title>testerton</title>
+<script>
+    function compoundInterest() {
+        let desired = Number(document.getElementById("desired").value);
+        let current = Number(document.getElementById("current").value);
+        let interest = Number(document.getElementById("interest").value) / 100;
+        let years = Number(0);
+        do {
+            current += current*interest;
+            years++;
+            document.write("Year " + years + ": " + current.toFixed(2) + "<br>")
+        }
+       while (current < desired) ;
+    }
+</script>
+</head>
+
+<body>
+<input type="number" min="0" id="current" placeholder="Current amount"><br>
+<input type="number" min="0" id="interest" placeholder="Interest (%)"><br>
+<input type="number" min="0" id="desired" placeholder="Desired amount"><br>
+<button onclick="compoundInterest()">Calculate interest</button><br>
+<p id="years"></p>
+
+</body>
+</html>

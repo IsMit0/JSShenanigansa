@@ -1,0 +1,29 @@
+<!DOCTYPE HTML>
+
+</DOCTYPE><html>
+<head>
+<title>testerton</title>
+<script>
+    function getAverage(){
+        let count = Number(document.getElementById("count").value);
+        let numbers = document.getElementById("numbers").value.split(",");
+        let total = 0
+        if (numbers.length!==count) {
+            alert("Your number count and your number of numbers dont add up quite right");
+        }
+        for (let i=0;i<numbers.length;i++) {
+            total+=Number(numbers[i]);
+        }
+        let average=total/count;
+        document.getElementById("result").innerHTML = average;
+    }
+</script>
+</head>
+
+<body>
+<input type="number" id="count" placeholder="Number of numbers"><br>
+<input type="text" id="numbers" placeholder="Comma Separated">
+<button onclick="getAverage()">Calculate</button>
+<p id="result"></p>
+</body>
+</html>
